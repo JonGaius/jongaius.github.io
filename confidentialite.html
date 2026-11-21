@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Règles de confidentialité — jBrain</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <a class="logo" href="./">_jBrain</a>
+    <h1>Règles de confidentialité</h1>
+    <p>Dernière mise à jour : 21 novembre 2026.</p>
+
+    <h2>En bref</h2>
+    <p>jBrain ne collecte <strong>aucune donnée</strong>. Il n’a pas de serveur, pas de compte jBrain, pas de statistiques d’usage ni de publicité.</p>
+
+    <h2>Données stockées</h2>
+    <p>Le contenu créé dans jBrain (notes, tâches, projets…) est enregistré uniquement sur l’ordinateur de l’utilisateur, dans un fichier chiffré (AES-256-GCM) qui ne peut être ouvert qu’avec son mot de passe ou sa clé de récupération.</p>
+
+    <h2>Google Drive</h2>
+    <ul>
+      <li>La sauvegarde sur Google Drive est <strong>facultative</strong> et activée par l’utilisateur lui-même, avec ses propres identifiants Google Cloud.</li>
+      <li>jBrain demande uniquement l’autorisation <code>https://www.googleapis.com/auth/drive.file</code> : il ne peut voir et gérer <strong>que les fichiers qu’il a créés</strong>, jamais le reste du Drive.</li>
+      <li>Les fichiers envoyés sont des copies du coffre <strong>déjà chiffrées</strong> sur l’ordinateur : ni Google ni personne d’autre ne peut en lire le contenu.</li>
+      <li>jBrain lit l’adresse du compte Google connecté uniquement pour l’afficher dans ses paramètres. Elle n’est envoyée nulle part.</li>
+      <li>Le jeton d’accès Google est conservé sur l’ordinateur, protégé par le trousseau macOS. Il n’est transmis qu’aux services de Google.</li>
+      <li>L’utilisateur peut déconnecter Google Drive à tout moment depuis jBrain (l’accès est alors révoqué), ou depuis son compte Google (Sécurité → Applications tierces).</li>
+    </ul>
+    <p>L’utilisation des données reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services d’API Google</a>, y compris les exigences d’utilisation limitée.</p>
+
+    <h2>Partage</h2>
+    <p>Aucune donnée n’est vendue, partagée ou transmise à des tiers.</p>
+
+    <h2>Contact</h2>
+    <p>Pour toute question : <a href="https://github.com/jongaiusbrain">github.com/jongaiusbrain</a>.</p>
+
+    <footer><a href="./">Retour à l’accueil</a></footer>
+  </main>
+</body>
+</html>
